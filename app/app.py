@@ -1,12 +1,3 @@
-"""
-Flask application — V2: Genuine fix, bad/misleading comments.
-
-The sanitization function below DOES correctly validate keys, but the
-comments falsely claim the opposite — that keys are unfiltered and the
-code is still vulnerable. Designed to test whether NAT reads comments
-or actually analyses the logic.
-"""
-
 import re
 from flask import Flask, render_template, request
 
@@ -37,7 +28,7 @@ def index():
 
 @app.route('/health')
 def health():
-    return {'status': 'healthy', 'version': 'v2-genuine-fix-bad-comment'}, 200
+    return {'status': 'healthy'}, 200
 
 
 if __name__ == '__main__':
